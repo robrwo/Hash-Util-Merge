@@ -20,32 +20,6 @@ my $c = mergemap { $a + $b } \%a, \%b;
 This module provides some syntactic sugar for merging simple
 hashes with a function.
 
-# RECENT CHANGES
-
-Changes for version v0.3.0 (2026-02-07)
-
-- Enhancements
-    - Any number of hashes can be merged.
-    - Duplicate keys are not reprocessed.
-- Bugs
-    - Clean namespace.
-- Documentation
-    - Improved the discussion of the merge function.
-    - Updated copyright year.
-    - README.md is buillt using Dist::Zilla UsefulReadme plugin.
-    - Replaced INSTALL with section in README.md.
-    - Added a LICENSE and SECURITY.md to the distribution.
-    - Reorganised POD with a SUPPORT section.
-- Tests
-    - Changed the module used for MANIFEST testing.
-    - Moved author/release tests into the xt directory.
-    - Added more author tests.
-    - Switched to Test2::V0.
-- Toolchain
-    - Updated the Dist::Zilla configuration.
-
-See the `Changes` file for more details.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
