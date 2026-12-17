@@ -22,7 +22,7 @@ hashes with a function.
 
 # RECENT CHANGES
 
-Changes for version v0.3.2 (2026-12-17)
+Changes for version v0.4.0 (2026-12-17)
 
 - Enhancements
     - Simplified the internals of mergemap.
