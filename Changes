@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}:
 
 {{$NEXT}}
+  [Tests]
+  - Switched newer tests to use Test2::V0.
 
 v0.3.1    2026-12-17 11:58:35+00:00 Europe/London
   [Bug Fixes]
