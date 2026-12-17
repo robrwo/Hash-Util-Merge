@@ -34,6 +34,7 @@ Changes for version v0.3.1 (2026-12-17)
     - Added SBOM to the distribution.
     - Added AI\_POLICY.md and automation policy.
     - Added x\_security\_contact to the metadata.
+    - Added more author tests.
 - Toolchain
     - Releases are signed with sigstore instead of Module::Signature.
 

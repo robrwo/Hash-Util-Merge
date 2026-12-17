@@ -19,6 +19,8 @@ Revision history for {{$dist->name}}:
 
   - Added x_security_contact to the metadata.
 
+  - Added more author tests.
+
   [Toolchain]
   - Releases are signed with sigstore instead of Module::Signature.
 
