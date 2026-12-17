@@ -32,6 +32,8 @@ Changes for version v0.3.1 (2026-12-17)
     - Fixed link to the git repository.
     - doap.xml added to the distribution.
     - Added SBOM to the distribution.
+    - Added AI\_POLICY.md and automation policy.
+    - Added x\_security\_contact to the metadata.
 - Toolchain
     - Releases are signed with sigstore instead of Module::Signature.
 

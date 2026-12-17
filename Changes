@@ -17,6 +17,8 @@ Revision history for {{$dist->name}}:
 
   - Added AI_POLICY.md and automation policy.
 
+  - Added x_security_contact to the metadata.
+
   [Toolchain]
   - Releases are signed with sigstore instead of Module::Signature.
 
