@@ -89,12 +89,10 @@ sub mergemap {
     my $glob_a = \ *{"${pkg}::a"};
     my $glob_b = \ *{"${pkg}::b"};
 
-    my $f = shift;
-    my $x = shift // { };
+    my ($f, $x, @ys) = @_;  # copy the arguments; don't keep using @_
+    $x //= { };
 
-    while (@_) {
-
-        my $y = shift;
+    for my $y (@ys) {
 
         my %r;
         for my $k ( List::Util::uniqstr( keys %$x, keys %$y ) ) {
