@@ -1,6 +1,9 @@
 Revision history for {{$dist->name}}:
 
 {{$NEXT}}
+  [Enhancements]
+  - Simplified the internals of mergemap.
+
   [Tests]
   - Switched newer tests to use Test2::V0.
 

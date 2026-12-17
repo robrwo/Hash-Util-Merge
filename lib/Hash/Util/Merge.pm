@@ -83,30 +83,32 @@ differentiating between a key that exists vs an C<undef> value.)
 =cut
 
 sub mergemap {
+    my ( $fn, @hs ) = @_;  # copy the arguments; don't keep using @_
+
+    my %r;
 
     my $pkg = caller;
-    no strict 'refs'; ## no critic (ProhibitNoStrict)
-    my $glob_a = \ *{"${pkg}::a"};
-    my $glob_b = \ *{"${pkg}::b"};
 
-    my ($f, $x, @ys) = @_;  # copy the arguments; don't keep using @_
-    $x //= { };
+    my @ks = List::Util::uniqstr( map { keys %$_ } @hs );
+    for my $k (@ks) {
 
-    for my $y (@ys) {
+        # This now largely follows the internals of List::Util::PP::reduce.
 
-        my %r;
-        for my $k ( List::Util::uniqstr( keys %$x, keys %$y ) ) {
-            next if exists $r{$k};
-            local *$glob_a = exists $x->{$k} ? \$x->{$k} : \(my $u);
-            local *$glob_b = exists $y->{$k} ? \$y->{$k} : \(my $v);
-            $r{$k} = $f->();
+        my ($a, @bs) = map { exists $_->{$k} ? $_->{$k} : undef } @hs;
+
+        no strict 'refs'; ## no critic (ProhibitNoStrict)
+        local *{"${pkg}::a"} = \$a;
+        my $glob_b = \*{"${pkg}::b"};
+
+        for my $b (@bs) {
+            local *$glob_b = \$b;
+            $a = $fn->();
         }
 
-        $x = \%r;
-
+        $r{$k} = $a;
     }
 
-    return $x;
+    return \%r;
 }
 
 BEGIN {

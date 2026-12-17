@@ -24,6 +24,8 @@ hashes with a function.
 
 Changes for version v0.3.2 (2026-12-17)
 
+- Enhancements
+    - Simplified the internals of mergemap.
 - Tests
     - Switched newer tests to use Test2::V0.
 
