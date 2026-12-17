@@ -26,6 +26,8 @@ Changes for version v0.3.1 (2026-12-17)
 
 - Bug Fixes
     - mergemap referenced freed arguments in @\_.
+- Documentation
+    - Updated maintainer email.
 
 See the `Changes` file for more details.
 
@@ -102,7 +104,7 @@ and may be cloned from [git://github.com/robrwo/Hash-Util-Merge.git](git://githu
 
 # AUTHOR
 
-Robert Rothenberg <rrwo@cpan.org>
+Robert Rothenberg <perl@rhizomnic.com>
 
 This module uses code from [List::Util::PP](https://metacpan.org/pod/List%3A%3AUtil%3A%3APP).
 
