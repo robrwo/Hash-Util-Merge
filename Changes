@@ -13,6 +13,8 @@ Revision history for {{$dist->name}}:
 
   - doap.xml added to the distribution.
 
+  - Added SBOM to the distribution.
+
   [Toolchain]
   - Releases are signed with sigstore instead of Module::Signature.
 

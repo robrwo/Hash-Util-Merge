@@ -31,6 +31,7 @@ Changes for version v0.3.1 (2026-12-17)
     - Updated maintainer email.
     - Fixed link to the git repository.
     - doap.xml added to the distribution.
+    - Added SBOM to the distribution.
 - Toolchain
     - Releases are signed with sigstore instead of Module::Signature.
 
