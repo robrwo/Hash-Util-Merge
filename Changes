@@ -11,6 +11,9 @@ Revision history for {{$dist->name}}:
 
   - Fixed link to the git repository.
 
+  [Toolchain]
+  - Releases are signed with sigstore instead of Module::Signature.
+
 v0.3.0    2026-02-07 15:37:41+00:00 Europe/London
   [Enhancements]
   - Any number of hashes can be merged.

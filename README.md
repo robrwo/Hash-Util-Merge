@@ -30,6 +30,8 @@ Changes for version v0.3.1 (2026-12-17)
 - Documentation
     - Updated maintainer email.
     - Fixed link to the git repository.
+- Toolchain
+    - Releases are signed with sigstore instead of Module::Signature.
 
 See the `Changes` file for more details.
 
