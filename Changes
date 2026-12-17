@@ -11,6 +11,8 @@ Revision history for {{$dist->name}}:
 
   - Fixed link to the git repository.
 
+  - doap.xml added to the distribution.
+
   [Toolchain]
   - Releases are signed with sigstore instead of Module::Signature.
 
