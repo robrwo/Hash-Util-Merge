@@ -7,7 +7,7 @@ use Exporter 5.57 ();
 use List::Util 1.45 ();
 use Sub::Util 1.45 ();
 
-our $VERSION = 'v0.4.0';
+our $VERSION = 'v0.4.1';
 
 # ABSTRACT: utility functions for merging hashes
 

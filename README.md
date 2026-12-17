@@ -20,17 +20,6 @@ my $c = mergemap { $a + $b } \%a, \%b;
 This module provides some syntactic sugar for merging simple
 hashes with a function.
 
-# RECENT CHANGES
-
-Changes for version v0.4.0 (2026-12-17)
-
-- Enhancements
-    - Simplified the internals of mergemap.
-- Tests
-    - Switched newer tests to use Test2::V0.
-
-See the `Changes` file for more details.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
