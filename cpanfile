@@ -15,6 +15,7 @@ on 'build' => sub {
 
 on 'test' => sub {
   requires "File::Spec" => "0";
+  requires "Hash::Util" => "0";
   requires "Module::Metadata" => "1.000015";
   requires "Test2::V0" => "0";
   requires "Test::More" => "0";

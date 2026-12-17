@@ -26,6 +26,7 @@ Changes for version v0.3.1 (2026-12-17)
 
 - Bug Fixes
     - mergemap referenced freed arguments in @\_.
+    - mergemap autovivified caller hashes.
 - Documentation
     - Updated maintainer email.
     - Fixed link to the git repository.

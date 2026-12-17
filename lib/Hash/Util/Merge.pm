@@ -97,8 +97,8 @@ sub mergemap {
         my %r;
         for my $k ( List::Util::uniqstr( keys %$x, keys %$y ) ) {
             next if exists $r{$k};
-            local *$glob_a = \$x->{$k};
-            local *$glob_b = \$y->{$k};
+            local *$glob_a = exists $x->{$k} ? \$x->{$k} : \(my $u);
+            local *$glob_b = exists $y->{$k} ? \$y->{$k} : \(my $v);
             $r{$k} = $f->();
         }
 
@@ -112,11 +112,6 @@ sub mergemap {
 BEGIN {
     Sub::Util::set_prototype '&@' => \&mergemap;
 }
-
-=head1 KNOWN ISSUES
-
-L<Readonly> hashes, or those with locked keys, may return an error
-when merged with a hash that has other keys.
 
 =head1 SEE ALSO
 
