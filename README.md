@@ -28,6 +28,7 @@ Changes for version v0.3.1 (2026-12-17)
     - mergemap referenced freed arguments in @\_.
 - Documentation
     - Updated maintainer email.
+    - Fixed link to the git repository.
 
 See the `Changes` file for more details.
 
@@ -100,7 +101,7 @@ then see `SECURITY.md` for instructions how to report security vulnerabilities.
 # SOURCE
 
 The development version is on github at [https://github.com/robrwo/Hash-Util-Merge](https://github.com/robrwo/Hash-Util-Merge)
-and may be cloned from [git://github.com/robrwo/Hash-Util-Merge.git](git://github.com/robrwo/Hash-Util-Merge.git)
+and may be cloned from [https://github.com/robrwo/Hash-Util-Merge.git](https://github.com/robrwo/Hash-Util-Merge.git)
 
 # AUTHOR
 
