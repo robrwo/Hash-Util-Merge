@@ -16,6 +16,7 @@ MYMETA.*
 inc/*
 
 Hash-Util-Merge-v*/*
+*.sigstore.json
 
 .build/
 
